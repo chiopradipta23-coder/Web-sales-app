@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Sales App - Nota Kunjungan</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 24px auto; padding: 0 16px; }
+    label { display: block; margin-top: 12px; font-weight: 600; }
+    input, textarea, button { width: 100%; padding: 10px; margin-top: 6px; box-sizing: border-box; }
+    button { cursor: pointer; font-weight: 600; }
+    .nota { border: 1px solid #ccc; padding: 16px; margin-top: 20px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Input Kunjungan Sales</h1>
+  <form id="visitForm">
+    <label>Nama Toko</label>
+    <input id="storeName" required placeholder="Contoh: Toko Berkah" />
+
+    <label>Nama Produk</label>
+    <input id="productName" required placeholder="Contoh: Kapsul Toren" />
+
+    <label>Harga Satuan (Rp)</label>
+    <input id="price" type="number" required value="25000" />
+
+    <label>Jumlah</label>
+    <input id="qty" type="number" required value="2" />
+
+    <label>Catatan</label>
+    <textarea id="note" rows="2" placeholder="Catatan kunjungan"></textarea>
+
+    <button type="submit">Simpan &amp; Buat Nota</button>
+  </form>
+
+  <div id="output" class="nota" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
